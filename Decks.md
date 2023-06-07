@@ -1,0 +1,1 @@
+Decks are collections of cards within a repository. Each card belongs to one and only one deck.
