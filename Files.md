@@ -1,10 +1,10 @@
-* Application files
+### Application files
 1. admin.json - establishes repositories and controls access to them
 2. chordDB.json - for each key, all the chord names to point to the chord codes
 3. codeDB.json - by code, points to the chord name for that code in each key
 4. constants.json
 5. musicConstants.json
-* Repository files
+### Repository files
 1. config.json - establishes [decks](Decks), [tag categories](Tags), [review options](ReviewingCards), and [userFields](UserFields)
 2. songBook.json - one record for each song
 3. reviewSongs.json - review dates indexed by song
