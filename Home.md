@@ -2,7 +2,7 @@
 
 ## Components
 
-* [testlink](google.com)
+* [Repositories](Repositories)
 * Decks
 * Tags
 * User fields
