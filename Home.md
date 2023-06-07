@@ -5,3 +5,5 @@
 * [Tags](Tags)
 * [UserFields](UserFields)
 * [Charts](Charts)
+* [Files](Files)
+* [Pages](Pages)
