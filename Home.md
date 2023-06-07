@@ -3,7 +3,7 @@
 ## Components
 
 * [Repositories](Repositories)
-* Decks
+* [Decks](Decks)
 * Tags
 * User fields
 * Charts
