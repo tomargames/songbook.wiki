@@ -5,5 +5,5 @@
 4. constants.json
 5. musicConstants.json
 * Repository files
-1. config.json - establishes [decks](Decks), [tag categories](Tags), review options, and [userFields](UserFields)
+1. config.json - establishes [decks](Decks), [tag categories](Tags), [review options](ReviewingCards), and [userFields](UserFields)
 
