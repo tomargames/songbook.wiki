@@ -14,7 +14,7 @@
 
 ## in /data
 ### Application files - accessed by all repositories
-1. **admin.json** - establishes repositories and controls access to them
+1. **xxxxxxxxxx.json** - establishes repositories and controls access to them
 2. **chordDB.json** - for each key, all the chord names to point to the chord codes
 3. **codeDB.json** - by code, points to the chord name for that code in each key
 4. **constants.json**
