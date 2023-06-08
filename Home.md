@@ -1,6 +1,7 @@
 # ToMarGames SongBook
 
 * [Overview](Overview)
+* [Issues Log](IssuesLog)
 * [Repositories](Repositories)
 * [Decks](Decks)
 * [Tags](Tags)
