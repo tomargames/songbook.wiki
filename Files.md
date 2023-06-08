@@ -1,17 +1,18 @@
 ## in /programs
-1. **Songs.py**
-2. **getCH.py**
-3. **index.py**
-4. **srchResults.py**
-5. **chordWork.py**
-6. **reports.py**
-7. **chordPalette.py**
-8. **getHistory.py**
-9. **saveAdminFile.py**
-10. **dataList.py**
-11. **tagList.py**
+1. **Songs.py** - main module
+2. **getCH.py** - gets a chart record for a song
+3. **index.py** - brings up the application
+4. **srchResults.py** - performs searched and returns results to application
+5. **chordWork.py** - local use only
+6. **reports.py** - stub for reports menu
+7. **chordPalette.py** - local use only
+8. **getHistory.py** - gets review history for a song
+9. **saveAdminFile.py** - saves admin file
+10. **dataList.py** - creates a list of selections for the search bar
+11. **tagList.py** - creates a list of selections of tags within a tag category
 ## in /js
-
+1. **songbook.js** - javascript functions
+2. **songs.css** - css for the application
 ## in /data
 ### Application files - accessed by all repositories
 1. **xxxxxxxxxx.json** - establishes repositories and controls access to them
@@ -27,7 +28,7 @@
 5. **reviewCharts.json** - chart data for each song
 6. **chordUsage.json** - from the chart data, indexed by codeDB codes
 ## in /metronome
-
+All files for the metronome: js, css, and data
 ## in Local Storage - stored on each device being used
 1. **songBookRR** - first character is O(wner) or U(ser), the rest is the repository (folder) 
 2. **songBookDD** - 0 or 1 for each deck within the repository
