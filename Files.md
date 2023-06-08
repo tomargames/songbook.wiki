@@ -13,6 +13,7 @@
 ## in /js
 1. **songbook.js** - javascript functions
 2. **songs.css** - css for the application
+3. **Repository folders** - stores owner media content for each repository
 ## in /data
 ### Application files - accessed by all repositories
 1. **xxxxxxxxxx.json** - establishes repositories and controls access to them
